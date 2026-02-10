@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s
+
+scrape_config:
+  - job_name: 'zig-aggregator'
+    static_config:
+      - targets: ['aggregator:8080']
